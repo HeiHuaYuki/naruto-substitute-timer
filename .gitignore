@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 本机标定数据：区域坐标和学到的颜色区间换个环境就是错的
+config.json
+
+# 运行时产物
+记录/
+标定核对.png
+诊断_实际截取范围.png
+配置预览_1920x1080.png
+
+# 工作区记忆
+.workbuddy/
